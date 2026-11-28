@@ -1,24 +1,25 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Muhammad Arifudin Yazid Ata — frontend engineer in Yogyakarta" width="100%">
+  <img src="assets/header-light.svg" alt="Muhammad Arifudin Yazid Ata — moving from interfaces to machine learning" width="100%">
 </picture>
 
-I build interfaces that hold up on a phone. Information Engineering at UGM,
-frontend work in TypeScript and Next.js, mobile in Flutter — plus the
-unglamorous parts of state management nobody puts in a screenshot.
+I came in through the interface side — TypeScript, Next.js, Flutter — and I'm now
+working on the half that decides whether the thing is actually right: datasets,
+features, and models that are honest about how well they generalise.
+
+Information Engineering at UGM, Yogyakarta.
 
 **Portfolio** → [portofolio-blue-rho-28.vercel.app](https://portofolio-blue-rho-28.vercel.app)
 **Email** → [yazidata6@gmail.com](mailto:yazidata6@gmail.com)
-**Elsewhere** → [LinkedIn](https://www.linkedin.com/in/yazid-ata/)
 
 ## Selected work
 
 | № | Repository | What it is |
 | --- | --- | --- |
-| 01 | [`hackathon-frontend`](https://github.com/foxsys1/hackathon-frontend) | KosCheck — rental-fraud screening built in 36 hours for the GDGOC UGM hackathon. Flutter, Dart. |
-| 02 | [`chess_analysis`](https://github.com/foxsys1/chess_analysis) | Lichess PGN pipeline — parse, featurise, model. Python, pandas, CatBoost. |
-| 03 | [`gdgoc-ugm-api`](https://github.com/foxsys1/gdgoc-ugm-api) | Typed content API behind the GDGOC UGM site: tracks, roles, journey, faqs, stats. |
-| 04 | [`study-case-gdgoc`](https://github.com/foxsys1/study-case-gdgoc) | E-commerce case study in Next.js and TypeScript — the state handling part of the frontend. |
+| 01 | [`chess_analysis`](https://github.com/foxsys1/chess_analysis) | My own dataset built from Lichess games, then outcome prediction. Accuracy rises 0.661 → 0.712 as the training set grows 3.8k → 38k rows; a logistic model on move-20 features reaches 0.749 at log loss 0.51. |
+| 02 | [`ames_housing_dataset`](https://github.com/foxsys1/ames_housing_dataset) | Ames sale prices through a scikit-learn pipeline, `log1p` target, RMSLE. Cross-validated: CatBoost 0.114, ridge 0.118, LightGBM 0.126. Treating nulls as "meaningfully absent" bought ~1%. |
+| 03 | [`titanic_dataset`](https://github.com/foxsys1/titanic_dataset) | Kaggle Titanic, worked by hand: a custom sklearn transformer that encodes survival rate per ticket, per-model hyperparameter search against a dummy baseline, then a blend of the best of each family. |
+| 04 | [`hackathon-frontend`](https://github.com/foxsys1/hackathon-frontend) | KosCheck — rental-fraud screening built in 36 hours for the GDGOC UGM hackathon. Flutter, Dart. The interface work I started from. |
 
 ## Activity
 
@@ -39,8 +40,11 @@ unglamorous parts of state management nobody puts in a screenshot.
 
 ## Tools
 
-TypeScript, Next.js, React, Tailwind, Flutter, Dart, Python, Go, FastAPI, pandas,
-scikit-learn, PostgreSQL, Git, Figma.
+**Models** — Python, pandas, NumPy, scikit-learn, CatBoost, XGBoost, LightGBM, Jupyter.
+
+**Interfaces** — TypeScript, Next.js, React, Tailwind, Flutter, Dart.
+
+**Also** — Go, PostgreSQL, Git.
 
 No percentages — these are things I have shipped something with.
 

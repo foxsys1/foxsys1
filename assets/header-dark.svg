@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="196" viewBox="0 0 900 196" role="img" aria-labelledby="t">
-  <title id="t">Muhammad Arifudin Yazid Ata — frontend engineer in Yogyakarta</title>
+  <title id="t">Muhammad Arifudin Yazid Ata — moving from interfaces to machine learning</title>
   <style>
     .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
               font-size: 11px; font-weight: 500; letter-spacing: 1.9px; fill: #9a9686; }
@@ -21,11 +21,11 @@
   </style>
 
   <rect class="hair" x="0" y="0" width="900" height="1"/>
-  <text class="kicker d1" x="4" y="32">YOGYAKARTA, INDONESIA · UTC+7 · FRONTEND</text>
+  <text class="kicker d1" x="4" y="32">YOGYAKARTA, INDONESIA · UTC+7 · MACHINE LEARNING</text>
   <text class="name d2" x="4" y="104">Muhammad Arifudin Yazid Ata</text>
   <rect class="bar" x="4" y="126" width="72" height="3"/>
-  <text class="sub d3" x="4" y="164">TypeScript, Next.js, and the parts nobody screenshots.</text>
-  <text class="kicker d4" x="4" y="190">github.com/foxsys1 — open to freelance frontend work</text>
+  <text class="sub d3" x="4" y="164">From interfaces to models, and honest about the numbers.</text>
+  <text class="kicker d4" x="4" y="190">github.com/foxsys1 — open to ML engineering internships</text>
   <rect x="766" y="52" width="13" height="13" rx="0" fill="#22211c" class="cell" style="animation-delay:0.55s"/>
   <rect x="786" y="52" width="13" height="13" rx="0" fill="#3a2c26" class="cell" style="animation-delay:0.58s"/>
   <rect x="806" y="52" width="13" height="13" rx="0" fill="#3a2c26" class="cell" style="animation-delay:0.60s"/>
