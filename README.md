@@ -39,8 +39,8 @@ unglamorous parts of state management nobody puts in a screenshot.
 
 ## Tools
 
-`TypeScript` · `Next.js` · `React` · `Tailwind` · `Flutter` · `Dart` · `Python` ·
-`Go` · `FastAPI` · `pandas` · `scikit-learn` · `PostgreSQL` · `Git` · `Figma`
+TypeScript, Next.js, React, Tailwind, Flutter, Dart, Python, Go, FastAPI, pandas,
+scikit-learn, PostgreSQL, Git, Figma.
 
 No percentages — these are things I have shipped something with.
 

@@ -8,52 +8,48 @@
     .sub    { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
               font-size: 16px; fill: #45433b; }
     .hair   { fill: #ddd8c9; }
-    .bar    { fill: #a63615; transform-origin: 0 50%; transform: scaleX(0);
-              animation: draw .9s cubic-bezier(.65,0,.25,1) .45s forwards; }
-    .rise   { opacity: 0; animation: rise .8s cubic-bezier(.2,.75,.25,1) forwards; }
-    .cell   { opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1) forwards; }
-    .d1 { animation-delay: .05s; } .d2 { animation-delay: .18s; }
-    .d3 { animation-delay: .30s; } .d4 { animation-delay: .42s; }
-    @keyframes rise { from { opacity: 0; transform: translateY(9px); }
-                       to   { opacity: 1; transform: translateY(0); } }
-    @keyframes draw { to { transform: scaleX(1); } }
-    @keyframes pop  { from { opacity: 0; } to { opacity: 1; } }
-    @media (prefers-reduced-motion: reduce) {
-      .rise, .cell { opacity: 1; animation: none; }
-      .bar { transform: scaleX(1); animation: none; }
-    }
+    .bar    { fill: #a63615; transform-origin: 0 50%;
+              animation: draw .8s cubic-bezier(.65,0,.25,1) .40s both; }
+    .rise   { animation: rise .75s cubic-bezier(.2,.75,.25,1) both; }
+    .cell   { animation: pop .5s ease-out both; }
+    .d1 { animation-delay: .05s; } .d2 { animation-delay: .16s; }
+    .d3 { animation-delay: .27s; } .d4 { animation-delay: .38s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(9px); } }
+    @keyframes draw { from { transform: scaleX(0); } }
+    @keyframes pop  { from { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .rise, .cell, .bar { animation: none; } }
   </style>
 
   <rect class="hair" x="0" y="0" width="900" height="1"/>
-  <text class="kicker rise d1" x="0" y="32">YOGYAKARTA, INDONESIA · UTC+7 · FRONTEND</text>
-  <text class="name rise d2" x="0" y="104">Muhammad Arifudin Yazid Ata</text>
-  <rect class="bar" x="0" y="126" width="72" height="3"/>
-  <text class="sub rise d3" x="0" y="164">TypeScript, Next.js, and the parts nobody screenshots.</text>
-  <text class="kicker rise d4" x="0" y="190">github.com/foxsys1 — open to freelance frontend work</text>
-  <rect x="762" y="52" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.55s"/>
-  <rect x="782" y="52" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.58s"/>
-  <rect x="802" y="52" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.60s"/>
-  <rect x="822" y="52" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.62s"/>
-  <rect x="742" y="72" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.65s"/>
-  <rect x="762" y="72" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.68s"/>
-  <rect x="782" y="72" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.70s"/>
-  <rect x="802" y="72" width="13" height="13" rx="0" fill="#bb7553" class="cell" style="animation-delay:0.73s"/>
-  <rect x="822" y="72" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.75s"/>
-  <rect x="842" y="72" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.78s"/>
-  <rect x="742" y="92" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.80s"/>
-  <rect x="762" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.83s"/>
-  <rect x="782" y="92" width="13" height="13" rx="0" fill="#a63615" class="cell" style="animation-delay:0.85s"/>
-  <rect x="802" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.88s"/>
-  <rect x="822" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.90s"/>
-  <rect x="842" y="92" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.93s"/>
-  <rect x="742" y="112" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.95s"/>
-  <rect x="762" y="112" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.98s"/>
-  <rect x="782" y="112" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:1.00s"/>
-  <rect x="802" y="112" width="13" height="13" rx="0" fill="#bb7553" class="cell" style="animation-delay:1.03s"/>
-  <rect x="822" y="112" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.05s"/>
-  <rect x="842" y="112" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.08s"/>
-  <rect x="762" y="132" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.10s"/>
-  <rect x="782" y="132" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.12s"/>
-  <rect x="802" y="132" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.15s"/>
-  <rect x="822" y="132" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.18s"/>
+  <text class="kicker d1" x="4" y="32">YOGYAKARTA, INDONESIA · UTC+7 · FRONTEND</text>
+  <text class="name d2" x="4" y="104">Muhammad Arifudin Yazid Ata</text>
+  <rect class="bar" x="4" y="126" width="72" height="3"/>
+  <text class="sub d3" x="4" y="164">TypeScript, Next.js, and the parts nobody screenshots.</text>
+  <text class="kicker d4" x="4" y="190">github.com/foxsys1 — open to freelance frontend work</text>
+  <rect x="766" y="52" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.55s"/>
+  <rect x="786" y="52" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.58s"/>
+  <rect x="806" y="52" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.60s"/>
+  <rect x="826" y="52" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.62s"/>
+  <rect x="746" y="72" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.65s"/>
+  <rect x="766" y="72" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.68s"/>
+  <rect x="786" y="72" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.70s"/>
+  <rect x="806" y="72" width="13" height="13" rx="0" fill="#bb7553" class="cell" style="animation-delay:0.73s"/>
+  <rect x="826" y="72" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.75s"/>
+  <rect x="846" y="72" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.78s"/>
+  <rect x="746" y="92" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.80s"/>
+  <rect x="766" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.83s"/>
+  <rect x="786" y="92" width="13" height="13" rx="0" fill="#a63615" class="cell" style="animation-delay:0.85s"/>
+  <rect x="806" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.88s"/>
+  <rect x="826" y="92" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:0.90s"/>
+  <rect x="846" y="92" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.93s"/>
+  <rect x="746" y="112" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:0.95s"/>
+  <rect x="766" y="112" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:0.98s"/>
+  <rect x="786" y="112" width="13" height="13" rx="0" fill="#d3aa95" class="cell" style="animation-delay:1.00s"/>
+  <rect x="806" y="112" width="13" height="13" rx="0" fill="#bb7553" class="cell" style="animation-delay:1.03s"/>
+  <rect x="826" y="112" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.05s"/>
+  <rect x="846" y="112" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.08s"/>
+  <rect x="766" y="132" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.10s"/>
+  <rect x="786" y="132" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.12s"/>
+  <rect x="806" y="132" width="13" height="13" rx="0" fill="#e3d3c6" class="cell" style="animation-delay:1.15s"/>
+  <rect x="826" y="132" width="13" height="13" rx="0" fill="#ece7da" class="cell" style="animation-delay:1.18s"/>
 </svg>
