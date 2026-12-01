@@ -1,3 +1,5 @@
+# foxsys1
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img src="assets/header-light.svg" alt="Muhammad Arifudin Yazid Ata, moving from interfaces to machine learning" width="100%">
@@ -52,3 +54,8 @@ No percentages, these are things I have shipped something with.
 
 <sub>Header drawn by hand as an SVG, and the snake is regenerated daily by
 <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
+
+
+## Overview
+
+Clean, structured implementation and documentation.
